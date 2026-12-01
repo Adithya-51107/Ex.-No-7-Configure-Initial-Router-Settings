@@ -1,5 +1,4 @@
 ## Ex. No: 7 – Configure Initial Router Settings
-# Date: ___________
 ________________________________________
 # Objective
 To perform basic router configuration tasks in Cisco Packet Tracer including:<br>
@@ -16,7 +15,7 @@ ________________________________________<br>
 •	Console cable (RS-232 to Console)<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot here showing Router R1 and PC with console connection)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5dd9975f-c091-4e04-8c8f-dfa2491a6a38" />
 ________________________________________
 # Procedure
 # Part 1: Verify the Default Router Configuration
@@ -80,10 +79,21 @@ ________________________________________
 ________________________________________
 # Output (Attach Screenshots)
 •	Console connection to router<br>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/97e9f5b2-0d62-449b-9bd8-a8bdad09d50f" />
+
 •	Running configuration before and after<br>
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/833a5bf0-c2fa-4eaa-98c4-111e4e55c4ac" />
+<img width="607" height="432" alt="image" src="https://github.com/user-attachments/assets/862cba7a-14f9-41ca-82bc-e3203659da79" />
+
 •	MOTD banner display<br>
+<img width="837" height="326" alt="image" src="https://github.com/user-attachments/assets/41673319-969c-495d-b402-c9d1da07c189" />
+
 •	Password prompts<br>
+<img width="865" height="450" alt="image" src="https://github.com/user-attachments/assets/0b03148a-e40a-4f94-b9c0-84bf8454909f" />
+
 •	Saved configuration in NVRAM and flash<br>
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/375eff98-3a46-4682-87a6-012a9f2d2d46" />
+
 ________________________________________
 # Result
 The router was successfully configured with hostname, banner, encrypted passwords, and secure console access. The configuration was verified and saved to NVRAM and flash, ensuring persistence across reboots.
